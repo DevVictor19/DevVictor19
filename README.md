@@ -1,16 +1,20 @@
 ## About
-Backend Software Engineer specializing in the development of scalable applications, microservices, distributed systems, and AI-powered solutions.
+Software Engineer focused on AI Engineering and Backend Development, specializing in building intelligent applications, agentic systems (Agentic AI), LLM-powered solutions, and scalable, distributed architectures.
+
+Experienced in developing APIs, microservices, and asynchronous processing systems, as well as building AI-powered applications using RAG, embeddings, vector databases, and intelligent agents.
+
+My focus is on developing agentic applications capable of using tools, executing workflows, interacting with external systems, and orchestrating complex tasks, integrating language models into real-world systems and production environments.
 
 Technologies and Tools:
-- Languages and Backend: TypeScript, JavaScript, Go (Golang), Node.js, NestJS
-- Cloud and DevOps: AWS, Docker, Kubernetes, ArgoCD, GitHub Actions
-- Databases and Messaging: PostgreSQL, MySQL, MongoDB, Redis, BullMQ, RabbitMQ, Kafka
-- AI and LLMs: RAG, Embeddings, Vector Databases, Qdrant, LangChain, LangGraph, AI Agents
-- Architecture and APIs: Clean Architecture, Microservices, Event-Driven Architecture (EDA), REST APIs
-- Frontend: React.js, Next.js
-- Engineering Practices: Code Reviews, Automated Testing, Agile Methodologies
+- AI Engineering: LLMs, Generative AI, Agentic AI, AI Agents, Multi-Agent Systems, RAG, Embeddings, Vector Databases, Qdrant, LangChain, LangGraph.
+- Languages and Backend: Python, TypeScript, JavaScript, Go (Golang), Node.js, NestJS, FastAPI.
+- Cloud and DevOps: AWS, Docker, Kubernetes, ArgoCD, GitHub Actions.
+- Databases and Messaging: PostgreSQL, MySQL, MongoDB, Redis, BullMQ, RabbitMQ, Kafka.
+- Architecture and APIs: Clean Architecture, Microservices, Event-Driven Architecture (EDA), Distributed Systems, REST APIs.
+- Frontend: React.js, Next.js.
+- Software Engineering: Automated Testing, Code Reviews, Agile Methodologies.
 
-Focused on building reliable, scalable, and high-performance backend systems, optimizing APIs and databases, and developing robust, maintainable digital products.
+I aim to build solutions that combine artificial intelligence and software engineering, delivering agentic applications and intelligent systems that are robust, scalable, maintainable, and production-ready.
 
 ## Resume
 
